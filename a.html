@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bouncing Box Animation</title>
+
+    <style>
+        /* Remove default spacing */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Center the box */
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f2f2f2;
+        }
+
+        /* Bounce animation */
+        @keyframes bounce {
+            0% {
+                transform: translatex(100px);
+            }
+
+            30% {
+                transform: translatex(60px);
+            }
+
+            50% {
+                transform: translatex(0);
+            }
+
+            70% {
+                transform: translatex(80px);
+            }
+
+            100% {
+                transform: translatex(100px);
+            }
+        }
+
+        /* Box styling */
+        .box {
+            width: 120px;
+            height: 120px;
+            background: #2E75B6;
+            color: white;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 10px;
+            font-size: 20px;
+            font-weight: bold;
+
+            animation: bounce 1.6s ease infinite;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">BOUNCE</div>
+
+</body>
+</html>
